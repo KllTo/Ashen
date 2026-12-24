@@ -22,6 +22,10 @@ With two players, monsters and bosses are tougher, hit harder and are harder to 
 
 The game needs WebGL 2 for its full picture and falls back to a simpler one without it. It measures how fast each device draws and adjusts the resolution by itself to hold the frame rate. The pause menu has a **Picture** setting (automatic, sharpest, smoothest) and an FPS counter.
 
+If the 3D looks wrong on a device, pause the game: the last line of the menu names the kind of 3D in use, the picture size, the frame rate, the graphics chip and, if something was switched off, the reason. **View** switches between 3D and 2D.
+
+Phones start with a lighter 3D picture. If the graphics driver restarts in the middle of a game, the game goes on in 2D and 3D comes back by itself, one level lighter; a session that ended suddenly also starts one level lighter the next time.
+
 ## Saves
 
 Saves are kept in each player's browser, separately for solo, co-op on one device and online games. In online games both players keep a copy, so either can host it again later from **Continue**.
