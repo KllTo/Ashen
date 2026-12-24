@@ -24,6 +24,18 @@ The game needs WebGL 2 for its full picture and falls back to a simpler one with
 
 If the 3D looks wrong on a device, pause the game: the last line of the menu names the kind of 3D in use, the picture size, the frame rate, the graphics chip and, if something was switched off, the reason. **View** switches between 3D and 2D.
 
+Every depth is lit by its own fires. Their light and the shadows it throws are worked out once, while the depth loads, so many fires cost no more per frame than one. A mist softens the far distance.
+
+The life and mana bars step back while nothing happens and grow clear again in a fight. Pause menu, **Bars**: light, medium or solid.
+
+Blood stays where it lands: it settles into the joints of the stones, runs down walls and pillars, soaks into snow, thins out in the rain and is carried on by the heroes' boots.
+
+## Sound
+
+All sound effects are made in the browser when the game starts, so there are no sound files to download. Pause menu, **Sound effects** and **Music**: off, low, medium or high.
+
+On a phone, tap an item, card or merchant offer to pick it and tap it again to equip, take or buy it. The buttons beside the panel (EQUIP, SELL, SELL COMMON, CLOSE) do the same. A player who joined online chooses with the stick and these buttons.
+
 Phones start with a lighter 3D picture. If the graphics driver restarts in the middle of a game, the game goes on in 2D and 3D comes back by itself, one level lighter; a session that ended suddenly also starts one level lighter the next time.
 
 ## Saves
