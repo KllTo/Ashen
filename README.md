@@ -18,6 +18,10 @@ The two browsers connect directly to each other (WebRTC). The free PeerJS servic
 
 With two players, monsters and bosses are tougher, hit harder and are harder to stagger. After the last boss both heroes can go straight on into the next New Game+. Each one adds a torment for the pair, seven in all, and after that they deepen without end.
 
+## Picture quality
+
+The game needs WebGL 2 for its full picture and falls back to a simpler one without it. It measures how fast each device draws and adjusts the resolution by itself to hold the frame rate. The pause menu has a **Picture** setting (automatic, sharpest, smoothest) and an FPS counter.
+
 ## Saves
 
 Saves are kept in each player's browser, separately for solo, co-op on one device and online games. In online games both players keep a copy, so either can host it again later from **Continue**.
