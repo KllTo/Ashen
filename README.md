@@ -30,6 +30,10 @@ The life and mana bars step back while nothing happens and grow clear again in a
 
 Blood stays where it lands: it settles into the joints of the stones, runs down walls and pillars, soaks into snow, thins out in the rain and is carried on by the heroes' boots.
 
+## Skills
+
+Each class has its own matter: steel and dust for the Knight, fire and frost for the Mage, golden light for the Paladin, black smoke with a red edge for the Assassin, violet threads in the dark for the Dark Mage, green soul-fire for the Necromancer and three claws for the Tamer. Blows crack the ground, throw chips and leave smoke and small flames. How much of this is drawn follows the picture setting, with a fixed limit per frame.
+
 ## Sound
 
 All sound effects are made in the browser when the game starts, so there are no sound files to download. Pause menu, **Sound effects** and **Music**: off, low, medium or high.
