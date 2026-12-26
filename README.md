@@ -16,7 +16,7 @@ The two browsers connect directly to each other (WebRTC). The free PeerJS servic
 
 ## Co-op difficulty
 
-With two players, monsters and bosses are tougher, hit harder and are harder to stagger. After the last boss both heroes can go straight on into the next New Game+. Each one adds a torment for the pair, seven in all, and after that they deepen without end.
+With two players, monsters and bosses are tougher, hit harder and are harder to stagger. Bosses answer a second hero most of all, whether it is a friend or an AI: more than twice the life, harder hits, shorter warnings, faster movement, and they spring at whoever stands furthest away. If someone joins or leaves in the middle of the fight, the boss changes a moment later and keeps its wounds. After the last boss both heroes can go straight on into the next New Game+. Each one adds a torment for the pair, seven in all, and after that they deepen without end.
 
 ## Picture quality
 
