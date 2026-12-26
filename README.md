@@ -34,6 +34,18 @@ Blood stays where it lands: it settles into the joints of the stones, runs down 
 
 Each class has its own matter: steel and dust for the Knight, fire and frost for the Mage, golden light for the Paladin, black smoke with a red edge for the Assassin, violet threads in the dark for the Dark Mage, green soul-fire for the Necromancer and three claws for the Tamer. Blows crack the ground, throw chips and leave smoke and small flames. How much of this is drawn follows the picture setting, with a fixed limit per frame.
 
+### Skill roads
+
+At levels 4, 8, 12, 16 and 20 a hero chooses one of two branches for a skill or the ultimate. Seven classes have 42 branches between them, and each skill branch splits once more. The choice opens when a fight is over; the whole tree is under **Skill tree** in the pause menu. Choices are saved with the hero.
+
+### Skills that evolve
+
+In nine of the darker depths, using the same skill again and again (3 to 5 times, with no other skill between) turns it into a dark form of its own for 16 seconds.
+
+## AI partner
+
+Press **O** on the character screen (phone: ULT) to let an AI play the second hero, alone or while you wait in an online room. Pause to call one, change its class or send it away. It answers link skills, gives up its place when a friend joins, and can play a friend's hero after they drop out. A game with an AI is saved like a game you play alone.
+
 ## Sound
 
 All sound effects are made in the browser when the game starts, so there are no sound files to download. Pause menu, **Sound effects** and **Music**: off, low, medium or high.
